@@ -1,6 +1,10 @@
 # The Funniest One-Line Excuse for Being Late to Work
 
-A make.fun bounty entry. The program writes exactly one punchy, original
+[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/febry10/late-work-excuse-20261224/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/febry10/late-work-excuse-20261224/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+
+A make.fun bounty entry for [The Funniest One-Line Excuse for Being Late to Work](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35). The program writes exactly one punchy, original
 one-line excuse for being late to work to `/output/entry.txt`.
 
 ## The line
